@@ -1,28 +1,24 @@
 // HOMEWORK1
-
 #include <stdio.h>
 
-int main()
-{
-    int a = 123456;
-    int b = 987654;
+int main () {
+	int a = 0; 
+	int b = 0;
 
-    unsigned char *p = (unsigned char *)&a;
-    unsigned char *p1 = (unsigned char *)&b;
+	char* p = (char*) &a;
+	char* p1 =(char*) &b;
+	int c = *(p + 1) = 12;
+	int e = *(p1 + 2) = 24;
+	int d = c + e;
+	int u = *(p + 3) = d;
+	printf("%d \n", u);
 
-    for (int i = 0; i < 4; i++)
-    {
-        printf("%p \n", (p + i));
-        printf("%p \n", (p1 + i));
-    }
+	printf("%d \n", a);
+	printf("%d \n", b);
+	printf("%d \n", a + b);
 
-    printf("%d %d \n", p[1], p1[2]);
-    int c = p[1] + p1[2];
-    printf("%d \n", c);
-    printf("%d \n", p[3]);
-    p[3] = c;
-    printf("%d \n", p[3]);
-}
+} 
+
 
 //HOMEWORK2
 
